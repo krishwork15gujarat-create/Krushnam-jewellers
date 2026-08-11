@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Products | Krushnam Jewellers</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- Header -->
+
+<header>
+
+<div class="logo">
+
+<img src="logo.png" alt="Logo">
+
+<div>
+
+<h1>KRUSHNAM JEWELLERS</h1>
+
+<p>Elegance In Every Ornament</p>
+
+</div>
+
+</div>
+
+<nav>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="products.html">Products</a></li>
+
+<li><a href="about.html">About</a></li>
+
+<li><a href="contact.html">Contact</a></li>
+
+<li><a href="login.html">Login</a></li>
+
+<li><a href="register.html">Register</a></li>
+<li>
+    <a href="#" class="cart-link" onclick="openCart()">
+        🛒
+    </a>
+</li>
+</ul>
+
+</nav>
+
+</header>
+
+<!-- Page Heading -->
+
+<section class="products-page">
+
+<h2>Our Jewellery Collection</h2>
+
+<p>
+Discover premium jewellery crafted for every occasion.
+</p>
+
+</section>
+
+<!-- Search -->
+
+<div class="search-box">
+
+<input
+type="text"
+id="searchInput"
+placeholder="Search Jewellery..."
+onkeyup="searchProduct()">
+
+</div>
+
+<!-- Category Filter -->
+
+<div class="filter-buttons">
+
+<button class="filter-btn active" data-filter="all">All</button>
+
+<button class="filter-btn" data-filter="ring">Rings</button>
+
+<button class="filter-btn" data-filter="necklace">Necklace</button>
+
+<button class="filter-btn" data-filter="earrings">Earrings</button>
+
+<button class="filter-btn" data-filter="bangles">Bangles</button>
+
+</div>
+
+<!-- Product Grid -->
+
+<div class="product-grid">
+<!-- Product 1 -->
+
+<div class="product" data-category="ring">
+
+<img src="ring1.jpg" alt="Ring">
+
+<h3>Royal Gold Ring</h3>
+
+<p class="price">
+
+
+
+₹84,999</p>
+
+<a href="ring1-details.html" class="btn">
+View Details
+</a>
+
+<a href="#" class="btn"
+onclick="addToCart(
+'Royal Gold Ring',
+84999,
+'ring1.jpg'
+)">
+Add To Cart
+</a>
+
+</div>
+
+<!-- Product 2 -->
+
+<div class="product" data-category="ring">
+
+<img src="ring2.jpg" alt="Ring">
+
+<h3>Classic Men's Ring</h3>
+
+<p class="price">
+
+
+
+₹92,999</p>
+
+<a href="ring2-details.html" class="btn">
+View Details
+</a>
+
+<a href="#" class="btn"
+onclick="addToCart(
+'Classic Men''s Ring',
+92999,
+'ring2.jpg'
+)">
+Add To Cart
+</a>
+
+</div>
+
+<!-- Product 3 -->
+
+<div class="product" data-category="ring">
+
+<img src="ring3.jpg" alt="Ring">
+
+<h3>Diamond Ring</h3>
+
+<p class="price">
+
+
+
+
+
+
+
+
+
+
+
+₹1,19,999</p>
+
+<a href="ring3-details.html" class="btn">
+View Details
+</a>
+
+<a href="#" class="btn"
+onclick="addToCart(
+'Diamond Flower Ring',
+119999,
+'ring3.jpg'
+)">
+Add To Cart
+</a>
+
+</div>
+
+<!-- Product 4 -->
+
+<div class="product" data-category="necklace">
+
+<img src="necklace1.jpg" alt="Necklace">
+
+<h3>Traditional Necklace</h3>
+
+<p class="price">
+
+
+
+₹8,49,999</p>
+
+<a href="necklace-details.html" class="btn">
+View Details
+</a>
+
+<a href="#" class="btn"
+onclick="addToCart(
+'Royal Gold Necklace',
+849999,
+'necklace1.jpg'
+)">
+Add To Cart
+</a>
+</div>
+
+<!-- Product 5 -->
+
+<div class="product" data-category="earrings">
+
+<img src="earrings1.jpg" alt="Earrings">
+
+<h3>Designer Earrings</h3>
+
+<p class="price">
+
+
+
+₹1,74,999</p>
+
+<a href="earrings-details.html" class="btn">
+View Details
+</a>
+
+<a href="#" class="btn"
+onclick="addToCart(
+'Diamond Earrings',
+174999,
+'earrings1.jpg'
+)">
+Add To Cart
+</a>
+
+</div>
+
+<!-- Product 6 -->
+
+<div class="product" data-category="bangles">
+
+<img src="bangle1.jpg" alt="Bangle">
+
+<h3>Gold Bangles</h3>
+
+<p class="price">
+
+
+
+₹4,69,999</p>
+
+<a href="bangle-details.html" class="btn">
+View Details
+</a>
+
+<a href="#" class="btn"
+onclick="addToCart(
+'Gold Bangles',
+469999,
+'bangle1.jpg'
+)">
+Add To Cart
+</a>
+
+</div>
+
+<!-- Product 7 -->
+
+<div class="product" data-category="pendant">
+
+<img src="pendant1.jpg" alt="Pendant">
+
+<h3>Diamond Pendant</h3>
+
+<p class="price">
+
+
+
+₹1,09,999</p>
+
+<a href="pendant-details.html" class="btn">
+View Details
+</a>
+<a href="#" class="btn"
+onclick="addToCart(
+'Diamond Pendant',
+109999,
+'pendant1.jpg'
+)">
+Add To Cart
+</a>
+
+</div>
+
+</div>
+
+<!-- Footer -->
+
+<footer>
+
+<div class="footer-container">
+
+<div class="footer-box">
+
+<h3>Krushnam Jewellers</h3>
+
+<p>Premium Gold & Diamond Jewellery</p>
+
+<p>Rajkot, Gujarat</p>
+
+</div>
+
+<div class="footer-box">
+
+<h3>Quick Links</h3>
+
+<p><a href="index.html">Home</a></p>
+
+<p><a href="products.html">Products</a></p>
+
+<p><a href="about.html">About</a></p>
+
+<p><a href="contact.html">Contact</a></p>
+
+</div>
+
+<div class="footer-box">
+
+<h3>Contact</h3>
+
+<p>Email : info@krushnam.com</p>
+
+<p>Phone : +91 9876543210</p>
+
+</div>
+
+</div>
+
+<hr>
+
+<p class="copyright">
+
+© 2026 Krushnam Jewellers. All Rights Reserved.
+
+</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
